@@ -1,0 +1,33 @@
+{
+  "api_version": "3.0",
+  "authors": "Shad Kaske",
+  "name": "libvirt VMs",
+  "icon": "images/icon.svg",
+  "instructions": "Lists the VMs on each libvirt connection. Enter starts the VM if needed and opens its virt-manager console; Alt+Enter shows Start or Shut down.",
+  "urls": {
+    "remote": "https://github.com/shadkaske/ulauncher-libvirt",
+    "website": "https://github.com/shadkaske/ulauncher-libvirt",
+    "issues": "https://github.com/shadkaske/ulauncher-libvirt/issues"
+  },
+  "triggers": {
+    "vm": {
+      "name": "VMs",
+      "description": "Start a libvirt VM and open its console",
+      "default_keyword": "vm"
+    }
+  },
+  "preferences": {
+    "uris": {
+      "name": "Connections",
+      "type": "input",
+      "description": "libvirt URIs to list, separated by spaces",
+      "default_value": "qemu:///system qemu:///session"
+    },
+    "network": {
+      "name": "Network",
+      "type": "input",
+      "description": "Network started before a VM on a system connection (empty: none)",
+      "default_value": "default"
+    }
+  }
+}
